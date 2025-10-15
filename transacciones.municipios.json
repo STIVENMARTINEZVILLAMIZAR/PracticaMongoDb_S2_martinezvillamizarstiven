@@ -1,0 +1,180 @@
+[{
+  "_id": {
+    "$oid": "68ef5a7a80de6065316f7953"
+  },
+  "municipio": "San Andrés",
+  "departamento": "Antioquia",
+  "cantidadIncautada": 120,
+  "año": 2022
+},
+{
+  "_id": {
+    "$oid": "68ef5a7a80de6065316f7954"
+  },
+  "municipio": "San Vicente",
+  "departamento": "Santander",
+  "cantidadIncautada": 200,
+  "año": 2023
+},
+{
+  "_id": {
+    "$oid": "68ef5a7a80de6065316f7955"
+  },
+  "municipio": "Santa Marta",
+  "departamento": "Magdalena",
+  "cantidadIncautada": 180,
+  "año": 2021
+},
+{
+  "_id": {
+    "$oid": "68ef5a7a80de6065316f7956"
+  },
+  "municipio": "Puerto Gaitán",
+  "departamento": "Meta",
+  "cantidadIncautada": 300,
+  "año": 2022
+},
+{
+  "_id": {
+    "$oid": "68ef5a7a80de6065316f7957"
+  },
+  "municipio": "Valledupar",
+  "departamento": "Cesar",
+  "cantidadIncautada": 250,
+  "año": 2024
+},
+{
+  "_id": {
+    "$oid": "68ef5a7a80de6065316f7958"
+  },
+  "municipio": "San Gil",
+  "departamento": "Santander",
+  "cantidadIncautada": 95,
+  "año": 2023
+},
+{
+  "_id": {
+    "$oid": "68ef5a7a80de6065316f7959"
+  },
+  "municipio": "La Ceja",
+  "departamento": "Antioquia",
+  "cantidadIncautada": 140,
+  "año": 2022
+},
+{
+  "_id": {
+    "$oid": "68ef5a7a80de6065316f795a"
+  },
+  "municipio": "La Plata",
+  "departamento": "Huila",
+  "cantidadIncautada": 170,
+  "año": 2021
+},
+{
+  "_id": {
+    "$oid": "68ef5a7a80de6065316f795b"
+  },
+  "municipio": "Santa Rosa",
+  "departamento": "Bolívar",
+  "cantidadIncautada": 210,
+  "año": 2024
+},
+{
+  "_id": {
+    "$oid": "68ef5a7a80de6065316f795c"
+  },
+  "municipio": "Puerto Asís",
+  "departamento": "Putumayo",
+  "cantidadIncautada": 220,
+  "año": 2023
+},
+{
+  "_id": {
+    "$oid": "68ef5a7a80de6065316f795d"
+  },
+  "municipio": "San Carlos",
+  "departamento": "Antioquia",
+  "cantidadIncautada": 160,
+  "año": 2022
+},
+{
+  "_id": {
+    "$oid": "68ef5a7a80de6065316f795e"
+  },
+  "municipio": "Yopal",
+  "departamento": "Casanare",
+  "cantidadIncautada": 310,
+  "año": 2021
+},
+{
+  "_id": {
+    "$oid": "68ef5a7a80de6065316f795f"
+  },
+  "municipio": "Zapatoca",
+  "departamento": "Santander",
+  "cantidadIncautada": 130,
+  "año": 2024
+},
+{
+  "_id": {
+    "$oid": "68ef5a7a80de6065316f7960"
+  },
+  "municipio": "Valledupar",
+  "departamento": "Cesar",
+  "cantidadIncautada": 190,
+  "año": 2023
+},
+{
+  "_id": {
+    "$oid": "68ef5a7a80de6065316f7961"
+  },
+  "municipio": "Puerto López",
+  "departamento": "Meta",
+  "cantidadIncautada": 260,
+  "año": 2022
+},
+{
+  "_id": {
+    "$oid": "68ef5a7a80de6065316f7962"
+  },
+  "municipio": "Santa Fe",
+  "departamento": "Antioquia",
+  "cantidadIncautada": 150,
+  "año": 2021
+},
+{
+  "_id": {
+    "$oid": "68ef5a7a80de6065316f7963"
+  },
+  "municipio": "San Pelayo",
+  "departamento": "Córdoba",
+  "cantidadIncautada": 100,
+  "año": 2024
+},
+{
+  "_id": {
+    "$oid": "68ef5a7a80de6065316f7964"
+  },
+  "municipio": "Villa de Leyva",
+  "departamento": "Boyacá",
+  "cantidadIncautada": 175,
+  "año": 2023
+},
+{
+  "_id": {
+    "$oid": "68ef5a7a80de6065316f7965"
+  },
+  "municipio": "La Vega",
+  "departamento": "Cundinamarca",
+  "cantidadIncautada": 200,
+  "año": 2022
+},
+{
+  "_id": {
+    "$oid": "68ef5a7a80de6065316f7966"
+  },
+  "municipio": "Guatapé",
+  "departamento": "Antioquia",
+  "cantidadIncautada": 240,
+  "año": 2021
+}]
